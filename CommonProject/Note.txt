@@ -1,0 +1,3 @@
+SDK:mO TRUONG PHAT TRIEN KIT 
+FAQ = viết tắt của “Frequently Asked Questions”
+name camera : STC-MCS322U3V
